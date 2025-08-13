@@ -5,7 +5,6 @@ ehthumbs.db
 Desktop.ini
 fall2025internship-f3e927c64a87.json
 
-
 # Ignore Python cache and temporary files
 __pycache__/
 *.pyc
@@ -28,9 +27,9 @@ __pycache__/
 *.bak
 *.swp
 
-# Ignore your JSON credentials file (optional, if you want to keep it private)
-#fall2025internship-f3e927c64a87.json
-* . e x e  
- G i t /  
- M y   G i t /  
- 
+# Ignore executable files
+*.exe
+
+# Ignore Git installers and folders
+Git/
+My Git/
