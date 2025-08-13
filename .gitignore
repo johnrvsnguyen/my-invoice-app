@@ -1,0 +1,30 @@
+# Ignore Windows system folders and files
+AppData/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Ignore Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Ignore environment and IDE files
+.env
+*.env
+*.venv/
+.vscode/
+.idea/
+
+# Ignore Office temporary files
+~$*
+
+# Ignore other temporary files
+*.tmp
+*.bak
+*.swp
+
+# Ignore your JSON credentials file (optional, if you want to keep it private)
+#fall2025internship-f3e927c64a87.json
